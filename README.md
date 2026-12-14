@@ -44,12 +44,14 @@
 
 | Project | What it is | Tech |
 |---|---|---|
-| **[Turf-Bpoking-App](https://github.com/Rislakp/Turf-Bpoking-App)** | Turf booking app | Flutter, Dart |
+| **LMS Landing Page** *(client work, private)* | Landing page for an online learning platform | Flutter, Dart |
+| **Unani Landing Page** *(client work, private)* | Landing screen for a Unani healthcare app | Flutter, Dart |
 | **[Careconnect](https://github.com/Rislakp/Careconnect)** | Care and health app | Flutter, Dart |
-| **[Homeopathy](https://github.com/Rislakp/Homeopathy)** | Homeopathy app | Flutter, Dart |
-| **[HomeopathyBackend](https://github.com/Rislakp/HomeopathyBackend)** | REST API for the Homeopathy app | JavaScript, Node.js |
-| **[Expense_tracker_Hive](https://github.com/Rislakp/Expense_tracker_Hive)** | Expense tracker with offline storage | Flutter, Hive |
-| **[Usermodule](https://github.com/Rislakp/Usermodule)** | User sign-up and profile module | Flutter, Dart |
+| **[Voicebot](https://github.com/Rislakp/voicebot)** | Voice assistant bot app | Flutter, Dart |
+| **[Turf-Bpoking-App](https://github.com/Rislakp/Turf-Bpoking-App)** | Turf booking app | Flutter, Dart |
+| **[Photo Gallery](https://github.com/Rislakp/-Photo-Gallery-)** | Photo gallery app | Flutter, Dart |
+| **[Weather App](https://github.com/Rislakp/Weather-App)** | Live weather forecast app | Flutter, Dart |
+| **Chat App** | Real-time chat app | Flutter, Dart |
 
 <!-- EDIT: change descriptions and tech to match what each repo really does -->
 

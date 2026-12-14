@@ -5,7 +5,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1F5C,100:1E40AF&height=170&section=header&text=Hi%2C%20I%27m%20Risla&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Flutter%20Developer%20%C2%B7%20Building%20clean%20mobile%20apps&descSize=16&descAlignY=60" alt="Header banner" />
 
-<a href="https://github.com/Rislakp"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=2F5BD6&center=true&vCenter=true&width=520&lines=Flutter+%26+Dart+developer;Turning+ideas+into+polished+apps;Currently+building+an+LMS+platform" alt="Typing intro" /></a>
+<a href="https://github.com/Rislakp"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=3000&pause=1000&color=2F5BD6&center=true&vCenter=true&width=520&lines=Flutter+Developer;Turning+ideas+into+polished+apps;Currently+building+an+LMS+platform" alt="Typing intro" /></a>
 
 <br/>
 
@@ -24,7 +24,7 @@
 - 📍 Based in **Kerala, India**
 - 🔭 Currently building an **LMS-style platform** with student and admin portals in Flutter (client work, so the code stays private)
 - 🌱 Learning: clean architecture, state management and backend APIs
-- 💬 Ask me about: Flutter, Dart, and building app UIs
+- 💬 Ask me about: **Flutter** and building app UIs
 - 📫 Open to: internships, junior roles and freelance projects <!-- EDIT -->
 
 ---

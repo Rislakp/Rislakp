@@ -5,17 +5,16 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1F5C,100:1E40AF&height=170&section=header&text=Hi%2C%20I%27m%20Risla&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Flutter%20Developer%20%C2%B7%20Building%20clean%20mobile%20apps&descSize=16&descAlignY=60" alt="Header banner" />
 
-<a href="https://github.com/Rislakp"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=3000&pause=1000&color=2F5BD6&center=true&vCenter=true&width=520&lines=Flutter+Developer;Turning+ideas+into+polished+apps;Currently+building+an+LMS+platform" alt="Typing intro" /></a>
+<a href="https://github.com/Rislakp"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=3000&pause=1000&color=2F5BD6&center=true&vCenter=true&width=520&lines=Flutter+Developer;Currently+building+an+LMS+platform" alt="Typing intro" /></a>
 
 <br/>
 
-<a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Email-0A1F5C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/your-linkedin/"><img src="https://img.shields.io/badge/LinkedIn-1E3A8A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:rizlaah01@gmail.com"><img src="https://img.shields.io/badge/Email-0A1F5C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/risla-k-p/"><img src="https://img.shields.io/badge/LinkedIn-1E3A8A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <img src="https://komarev.com/ghpvc/?username=Rislakp&style=for-the-badge&color=0A1F5C&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
 
-<!-- EDIT: replace your-email@example.com and your-linkedin above -->
 
 ---
 

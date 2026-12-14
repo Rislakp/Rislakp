@@ -22,6 +22,7 @@
 ## 👩‍💻 About me
 
 - 📍 Based in **Kerala, India**
+- 🎓 Built an **LMS-style platform** with student and admin portals in Flutter (client work, so the code stays private)
 - 🔭 Currently building **BiaMarket**, a craft marketplace with subscription boxes (Flutter, Node.js, MongoDB, Razorpay)
 - 🌱 Learning: clean architecture, state management and backend APIs
 - 💬 Ask me about: Flutter, Dart, and building app UIs
@@ -33,7 +34,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=flutter,dart,cpp,html,css,js,nodejs,mongodb,firebase,git,github,figma,vscode&perline=7" alt="Skills" />
+<img src="https://skillicons.dev/icons?i=c,java,flutter,dart,html,css,js,nodejs,mongodb,firebase,git,github,figma,vscode,androidstudio&perline=8" alt="Skills" />
 
 </div>
 
